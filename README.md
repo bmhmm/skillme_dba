@@ -28,4 +28,5 @@ A beginner-friendly library database built with SQLite.
 ---
 
 *This repository will be updated as I progress through the SkillMe SQL and Databases Internship.*
+=====
 
