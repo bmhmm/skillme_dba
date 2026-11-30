@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # SkillMe DBA
 
 A practical portfolio documenting my journey in SQL, database administration, and database development through the SkillMe SQL and Databases Internship.
@@ -29,4 +28,4 @@ A beginner-friendly library database built with SQLite.
 ---
 
 *This repository will be updated as I progress through the SkillMe SQL and Databases Internship.*
-=======
+
