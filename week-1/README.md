@@ -36,3 +36,11 @@ ShelfWise is a simple library management database built with SQLite. It manages 
 - DB Browser for SQLite
 - SQLite
 - Git and GitHub
+
+## Database Screenshots
+
+### Database Structure
+
+The following screenshot shows the three tables created in DB Browser for SQLite: `books`, `members`, and `loans`.
+
+![Database Structure](Screenshots/database-structure.png)
