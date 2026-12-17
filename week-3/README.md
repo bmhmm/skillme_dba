@@ -30,7 +30,7 @@ Implemented three subqueries:
 
 3. **Members who never borrowed:** Uses `NOT EXISTS` to identify members without loan records. No rows were returned, meaning all 10 members had borrowed books.
 
-See `SQL-Scripts/subqueries.sql`.
+See `SQL-Scripts/queries_week3.sql` for the combined qualification queries. The original standalone queries are also available in `SQL-Scripts/subqueries.sql`.
 
 ![Subquery results](Screenshots/02_subqueries.png)
 
@@ -45,7 +45,7 @@ The CTE returned the same three members as the original subquery.
 
 **Learning:** CTEs improve readability by separating complex query logic into named steps.
 
-See `SQL-Scripts/cte.sql`.
+The CTE is included in `SQL-Scripts/queries_week3.sql` alongside the three subqueries. The standalone version is also available in `SQL-Scripts/cte.sql`.
 
 ![CTE results](Screenshots/03_cte.png)
 
@@ -125,6 +125,7 @@ Indexes also require additional storage and can slow down INSERT, UPDATE, and DE
 week-3/
 ├── SQL-Scripts/
 │   ├── generate_loans.sql
+│   ├── queries_week3.sql
 │   ├── subqueries.sql
 │   ├── cte.sql
 │   ├── views.sql
